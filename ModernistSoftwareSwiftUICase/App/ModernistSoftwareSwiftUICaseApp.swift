@@ -2,7 +2,7 @@
 //  ModernistSoftwareSwiftUICaseApp.swift
 //  ModernistSoftwareSwiftUICase
 //
-//  Created by orphex on 1.07.2025.
+//  Created by Kaan Yeyrek on 01.07.2025.
 //
 
 import SwiftUI
